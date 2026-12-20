@@ -1,0 +1,4 @@
+Invoice #: INV-1002
+Vendor: Blue River Tools
+Date: 2026-12-03
+Total: $1,320.00

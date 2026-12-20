@@ -1,0 +1,3 @@
+Invoice #: INV-1004
+Vendor: Front Range Paper
+Total: $410.00

@@ -1,0 +1,4 @@
+Invoice #: INV-1003
+Vendor: Mesa Office Co
+Date: 2026-12-07
+Total: $75.25

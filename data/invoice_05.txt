@@ -1,0 +1,4 @@
+Invoice #: INV-1005
+Vendor: Summit Hardware
+Date: 2026-12-10
+Total: $-50.00
